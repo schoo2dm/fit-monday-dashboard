@@ -134,7 +134,7 @@
     {
       "id": "mwjawvbrbljjvoy0vc8",
       "title": "Waitlisting",
-      "body": "We recently recieved feedback that everyone may not know how to waitlist patients who would like to be seen at a certain date/time but the schedule is full that day. To waitlist:\n1. Make a personal appointment block above your (provider) schedule in the greyed out area\n2. Type \"WAITLIST: *Patient Name* *Time they prefer*\" in the description box\n3. Inform your PCC that if someone cancels at that day and time to please call the waitlisted patient and fill the empty slot"
+      "body": "Everyone should now see a waitlist block above their schedule every day of the week! If patients need/want to get in that day but there arent any available times that work for them. Put their name and preffered time in the waitlist and ask your PCC to call them if something opens up.\nExample: \"John Smith - after 4pm, Phil McCracken - before 10am\""
     },
     {
       "id": "mvybxb9n3fkbf8zhcxq",
